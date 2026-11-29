@@ -181,5 +181,7 @@ fn pushArg(args: []const []const u8) void {
 }
 fn toStatus(l: *Lua) c.SDL_AppResult {
     const v = l.toInteger(-1) catch 0;
+    l.pop(1);
+    std.debug.assert(l.getTop() == 0);
     return if (v >= 0 and v <= 2) @intCast(v) else c.SDL_APP_CONTINUE;
 }
