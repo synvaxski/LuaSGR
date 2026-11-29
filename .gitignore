@@ -1,0 +1,9 @@
+.zig-cache/
+zig-out/
+zig-pkg/
+
+.vscode/
+*.swp
+
+.DS_Store
+Thumbs.db

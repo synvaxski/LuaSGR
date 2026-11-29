@@ -1,0 +1,24 @@
+.{
+    .name = .sgr,
+    .version = "0.0.0",
+    .fingerprint = 0x3d41e26bd852d722,
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        .zlua = .{
+            .url = "git+https://github.com/synvaxski/ziglua-luajit-rolling-release#43971283091421df8079d39a92d08fdfe0dbe2d9",
+            .hash = "zlua-0.1.0-hGRpC1WkBQBGg_LaZquFYCwzRHQXTi3PpXzIM9Ct8h_C",
+        },
+        .sdl = .{
+            .url = "git+https://github.com/allyourcodebase/SDL.git#20fa050759715e9bb4b7c017638533183ac4bdfb",
+            .hash = "sdl-1.0.13+3.4.18-i4QD0ecRqgC2w2zi7izuce6eaiJQ-5f83rTofH6_6CHK",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "README.md",
+        "LICENSE.txt",
+        "THIRD-PARTY-NOTICES.md",
+    },
+}
