@@ -3,3 +3,5 @@
 *.zig text eol=lf
 *.zon text eol=lf
 *.lua text eol=lf
+
+src/lua/sdl3_ffi.lua linguist-vendored
